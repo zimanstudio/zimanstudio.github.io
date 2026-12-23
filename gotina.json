@@ -1,0 +1,595 @@
+{
+ "surum": 1,
+ "gotin": [
+  {
+   "k": "Dostanî ji bo roja reş e.",
+   "t": "Dostluk kara gün içindir.",
+   "c": "atasözü"
+  },
+  {
+   "k": "Sîwar heta ku nekeve nabe sîwar.",
+   "t": "Bir musibet bin nasihatten iyidir.",
+   "c": "atasözü"
+  },
+  {
+   "k": "Goşt bê hestî nabe.",
+   "t": "Kemiksiz et olmaz.",
+   "c": "atasözü"
+  },
+  {
+   "k": "Mar çiqas xwar bigere, wê rast here qulê.",
+   "t": "Yılan ne kadar eğri gezse de deliğine doğru girer.",
+   "c": "atasözü"
+  },
+  {
+   "k": "Ev meywe eger ne abdar e / Kurmanci ye ev qeder li kar e",
+   "t": "Bu meyve sulu olmasa da Kürtçedir, bu kadarı da iş görür.",
+   "y": "Ehmedê Xanî, Mem û Zîn (343)",
+   "c": "şair sözü"
+  },
+  {
+   "k": "Qaz bi qazan re, baz bi bazan re.",
+   "t": "Kaz kazla, doğan doğanla.",
+   "c": "atasözü"
+  },
+  {
+   "k": "Lêv ji diranan pêştir e.",
+   "t": "Dudak dişten öndedir.",
+   "c": "atasözü"
+  },
+  {
+   "k": "Bizina bi şûn de bimîne behra gur e.",
+   "t": "Sürüden ayrılanı kurt kapar.",
+   "c": "atasözü"
+  },
+  {
+   "k": "Paşiya virê çar tilî ye.",
+   "t": "Yalanın sonu dört parmaktır (kısadır).",
+   "c": "atasözü"
+  },
+  {
+   "k": "Li kerê siwar e, li kerê digere.",
+   "t": "Eşeğine binmiş, eşeğini arıyor.",
+   "c": "deyim"
+  },
+  {
+   "k": "Kêr gihîştiye hestî.",
+   "t": "Bıçak kemiğe dayanmış.",
+   "c": "deyim"
+  },
+  {
+   "k": "Gul li gulê dinihere, sor dibe.",
+   "t": "Üzüm üzüme baka baka kararır.",
+   "c": "atasözü"
+  },
+  {
+   "k": "Pirsî ji dinê min ev bi hikmet / Mehra te çi? Gote min ku “himmet”",
+   "t": "Dünyaya hikmetle sordum: \"Mehrin ne?\" \"Himmet (gayret)\" dedi.",
+   "y": "Ehmedê Xanî, Mem û Zîn (214)",
+   "c": "şair sözü"
+  },
+  {
+   "k": "Bila hindik be bila rindik be.",
+   "t": "Az olsun öz olsun.",
+   "c": "atasözü"
+  },
+  {
+   "k": "Xêr bike, bi avê de berde.",
+   "t": "İyilik yap, denize at.",
+   "c": "atasözü"
+  },
+  {
+   "k": "Şêr ku şêr e, çi jin e çi mêr e.",
+   "t": "Aslan aslandır; kadını erkeği olmaz.",
+   "c": "atasözü"
+  },
+  {
+   "k": "Heta me aqil nas kir, 'emir xilas kir.",
+   "t": "Atı alan Üsküdar'ı geçti.",
+   "c": "atasözü"
+  },
+  {
+   "k": "Çiqas tu zana be jî, ji zana bipirse.",
+   "t": "Ne kadar bilgili olsan da bilene sor.",
+   "c": "atasözü"
+  },
+  {
+   "k": "Av di conî de dikutin.",
+   "t": "Boşuna kürek sallamak.",
+   "c": "deyim"
+  },
+  {
+   "k": "Rastî, xezîna zêr e.",
+   "t": "Doğruluk bir altın hazinesidir.",
+   "c": "atasözü"
+  },
+  {
+   "k": "Ey dil! meçe bê çiraxê canî / Zulmat e tu kor î rê nizanî",
+   "t": "Ey gönül, can çırası olmadan yola çıkma; karanlıktır, görmezsin, yolu bilmezsin.",
+   "y": "Ehmedê Xanî, Mem û Zîn (1381)",
+   "c": "şair sözü"
+  },
+  {
+   "k": "Sal bi sal, xwezî bi par.",
+   "t": "Her yıl geçen yılı arattırır.",
+   "c": "atasözü"
+  },
+  {
+   "k": "Kurmê şîrî heta pîrî.",
+   "t": "Sütle giren huy, yaşlanınca çıkar.",
+   "c": "atasözü"
+  },
+  {
+   "k": "Bi ciwanî bike, bi pîrî bixwe.",
+   "t": "Gençken çalış, yaşlanınca ye.",
+   "c": "atasözü"
+  },
+  {
+   "k": "Xweş dibe birîna xenceran, xweş nabe birîna xeberan.",
+   "t": "Bıçak yarası geçer, gönül yarası geçmez.",
+   "c": "atasözü"
+  },
+  {
+   "k": "Pelê darê, mizgîniya biharê.",
+   "t": "Ağacın yaprağı baharın müjdesidir.",
+   "c": "atasözü"
+  },
+  {
+   "k": "Heta mirov nexweş nekeve, mirov nizane şev çiqas dirêj e.",
+   "t": "İnsan hasta düşmeden gecenin ne kadar uzun olduğunu bilmez.",
+   "c": "atasözü"
+  },
+  {
+   "k": "Bi kevirekî du qûç dixe.",
+   "t": "Bir taşla iki kuş vurmak.",
+   "c": "deyim"
+  },
+  {
+   "k": "Ev name eger xirab e, ger qenc / Kêşaye me wî digel dused renc",
+   "t": "Bu kitap kötü de olsa iyi de olsa, onun için iki yüz zahmet çektik.",
+   "y": "Ehmedê Xanî, Mem û Zîn (337)",
+   "c": "şair sözü"
+  },
+  {
+   "k": "Havînan berhev bike, da ku tu zivistanan bixwe.",
+   "t": "Yazın biriktir ki kışın yiyesin.",
+   "c": "atasözü"
+  },
+  {
+   "k": "Dostê baş di roja teng de xuya ye.",
+   "t": "İyi dost kara günde belli olur.",
+   "c": "atasözü"
+  },
+  {
+   "k": "Çerxa cîhanê bi xwendinê digere.",
+   "t": "Dünyanın çarkı okumakla döner.",
+   "c": "atasözü"
+  },
+  {
+   "k": "Ker çi zane zeferan çi ye.",
+   "t": "Eşek hoşaftan ne anlar.",
+   "c": "atasözü"
+  },
+  {
+   "k": "Çiya çiqas bilind be, wê rê pê keve.",
+   "t": "Dağ ne kadar yüksek olsa da üstünden yol geçer.",
+   "c": "atasözü"
+  },
+  {
+   "k": "Dermanê xwestinê dayîn e.",
+   "t": "İstemenin ilacı vermektir.",
+   "c": "atasözü"
+  },
+  {
+   "k": "Rê ji dilan diçe dilan.",
+   "t": "Gönülden gönüle yol vardır.",
+   "c": "atasözü"
+  },
+  {
+   "k": "Mîrim tu here bibêje Zînê / Mem suhtiyê agirê evînê",
+   "t": "Mirim, git Zîn'e söyle: Mem aşk ateşinde yandı.",
+   "y": "Ehmedê Xanî, Mem û Zîn (1981)",
+   "c": "şair sözü"
+  },
+  {
+   "k": "Aqil, rêberê merivan e.",
+   "t": "Akıl insanın yol göstericisidir.",
+   "c": "atasözü"
+  },
+  {
+   "k": "Bira bira ye, bazar başqe ye.",
+   "t": "Kardeş kardeştir, pazar ayrıdır.",
+   "c": "atasözü"
+  },
+  {
+   "k": "Her giyayek li ser koka xwe şîn dibe.",
+   "t": "Her ot kendi kökü üstünde biter.",
+   "c": "atasözü"
+  },
+  {
+   "k": "Ji ber çirrikê çû ber zemherîrê.",
+   "t": "Damladan kaçıp zemheriye yakalandı.",
+   "c": "deyim"
+  },
+  {
+   "k": "Devê wî negihîşte tirî, digo tirş e.",
+   "t": "Ağzı üzüme yetişmedi, \"ekşi\" dedi.",
+   "c": "atasözü"
+  },
+  {
+   "k": "Yek hêjayî hezaran e, hezar ne hêjayî yekî ne.",
+   "t": "Biri bine değer, bini bire değmez.",
+   "c": "atasözü"
+  },
+  {
+   "k": "Berxê çê li ber kozê kifş e.",
+   "t": "İyi kuzu ağıl başında belli olur.",
+   "c": "atasözü"
+  },
+  {
+   "k": "Tûtî bi xwe ma şeker dirêjin / Herçî dibihên ewî dibêjin",
+   "t": "Papağanlar kendiliğinden mi şeker döker? Ne duyarlarsa onu söylerler.",
+   "y": "Ehmedê Xanî, Mem û Zîn (76)",
+   "c": "şair sözü"
+  },
+  {
+   "k": "Qencî nayê jibîrkirin.",
+   "t": "İyilik unutulmaz.",
+   "c": "atasözü"
+  },
+  {
+   "k": "Bi pirsê mirov diçe Xursê.",
+   "t": "Sora sora Bağdat bulunur.",
+   "c": "atasözü"
+  },
+  {
+   "k": "Ne şîş bişewite, ne kebab.",
+   "t": "Ne şiş yansın, ne kebap.",
+   "c": "deyim"
+  },
+  {
+   "k": "Her ketinek, hînbûnek e.",
+   "t": "Her düşüş bir öğrenmedir.",
+   "c": "atasözü"
+  },
+  {
+   "k": "Tiştê ku çû mede dû.",
+   "t": "Gidenin peşine düşme.",
+   "c": "atasözü"
+  },
+  {
+   "k": "Tu xwe nepesinîne, bila xelk te bipesinîne.",
+   "t": "Kendini övme, bırak başkaları seni övsün.",
+   "c": "atasözü"
+  },
+  {
+   "k": "Ga dimire çerm dimîne, mêr dimire nav dimîne.",
+   "t": "At ölür meydan kalır, yiğit ölür şan kalır.",
+   "c": "atasözü"
+  },
+  {
+   "k": "Xanî ji kemalê bêkemalî / Meydana kemalê dîtî xalî",
+   "t": "Xanî kemal sahibi olmadığı halde, kemal meydanını boş buldu.",
+   "y": "Ehmedê Xanî, Mem û Zîn (235)",
+   "c": "şair sözü"
+  },
+  {
+   "k": "Di dehlê de şêr jî hene, rovî jî.",
+   "t": "Ormanda aslan da var, tilki de.",
+   "c": "atasözü"
+  },
+  {
+   "k": "Ev hevira hê gelek avê hilîne.",
+   "t": "Bu hamur daha çok su kaldırır.",
+   "c": "deyim"
+  },
+  {
+   "k": "Bi cêrê hevalan meçe avê.",
+   "t": "Arkadaşının testisiyle suya gitme.",
+   "c": "atasözü"
+  },
+  {
+   "k": "Neyarê bavan nabin dostê lawan.",
+   "t": "Babaların düşmanı oğulların dostu olmaz.",
+   "c": "atasözü"
+  },
+  {
+   "k": "Kesê xebatkar nanê xwe ji kevir der tîne.",
+   "t": "Çalışkan insan ekmeğini taştan çıkarır.",
+   "c": "atasözü"
+  },
+  {
+   "k": "Xebera xweş ji qulê dikişîne marê reş.",
+   "t": "Tatlı söz kara yılanı deliğinden çıkarır.",
+   "c": "atasözü"
+  },
+  {
+   "k": "Bi xelqê bişêwire, bi aqilê xwe bike.",
+   "t": "Herkese danış, aklına göre yap.",
+   "c": "atasözü"
+  },
+  {
+   "k": "Aşiqê dîlberhebîn dildayê dildarê xwe ye / Vi zemanî her kesek bêşubhe xemxwarê xwe ye",
+   "t": "Sevgilisi olan âşık kendi yarine gönül vermiştir; bu zamanda herkes şüphesiz kendi derdini çeker.",
+   "y": "Ehmedê Xanî, Dîwan",
+   "c": "şair sözü"
+  },
+  {
+   "k": "Ji zefranê xilas bûye û ketiye qetranê.",
+   "t": "Yağmurdan kaçarken doluya tutulmak.",
+   "c": "deyim"
+  },
+  {
+   "k": "Ya kevir li cêr ket, ya cêr li kevir.",
+   "t": "Taş testiye de vursa, testi taşa da vursa.",
+   "c": "atasözü"
+  },
+  {
+   "k": "Heta serê govendê xwar be, govend rast nabe.",
+   "t": "Halayın başı eğri oldukça halay düzelmez.",
+   "c": "atasözü"
+  },
+  {
+   "k": "Êşa tiliyê, ya hemû laşî ye.",
+   "t": "Parmağın ağrısı bütün bedenin ağrısıdır.",
+   "c": "atasözü"
+  },
+  {
+   "k": "Derbekê li nal dixe, yekê li bizmar.",
+   "t": "Bir nalına bir mıhına vurur.",
+   "c": "deyim"
+  },
+  {
+   "k": "Rovîkî geryayî ji şêrekî sekinî çêtir e.",
+   "t": "Gezen tilki, yatan aslandan iyidir.",
+   "c": "atasözü"
+  },
+  {
+   "k": "Kes tilîka xwe nake çavê xwe.",
+   "t": "Kimse parmağını kendi gözüne sokmaz.",
+   "c": "atasözü"
+  },
+  {
+   "k": "Maceraya Xidir dîwarê yetîmî bû selef / Vî zemanî her kesek mi’marê dîwarê xwe ye",
+   "t": "Hızır'ın yetimin duvarını onarması eskidendi; bu zamanda herkes kendi duvarının ustasıdır.",
+   "y": "Ehmedê Xanî, Dîwan",
+   "c": "şair sözü"
+  },
+  {
+   "k": "Qenciya herî mezin, zanîn e.",
+   "t": "En büyük iyilik bilgidir.",
+   "c": "atasözü"
+  },
+  {
+   "k": "Serê kesê rast, tim bilind e.",
+   "t": "Dürüst insanın başı hep diktir.",
+   "c": "atasözü"
+  },
+  {
+   "k": "Bi ava hindik aş nagere.",
+   "t": "Az suyla değirmen dönmez.",
+   "c": "atasözü"
+  },
+  {
+   "k": "Ê neçîne naçine.",
+   "t": "Ekmeyen biçmez.",
+   "c": "atasözü"
+  },
+  {
+   "k": "Serê du beranan di dîzekê de nakele.",
+   "t": "İki koçun başı bir kazanda kaynamaz.",
+   "c": "atasözü"
+  },
+  {
+   "k": "Piyên wî ketibû soleke teng.",
+   "t": "İki ayağı bir pabuca sıkışmak.",
+   "c": "deyim"
+  },
+  {
+   "k": "Ji ava gurgure metirse, ji ava nermik bitirse.",
+   "t": "Gürül gürül akan sudan korkma, sessiz akan sudan kork.",
+   "c": "atasözü"
+  },
+  {
+   "k": "Kes nehin qet hilgirit barê te ew bê ucretê / Gerçi Îsa bit ku wi fikra ker û barê xwe ye",
+   "t": "Kimse yükünü karşılıksız taşımaz; İsa bile olsa, aklı kendi eşeğinde ve yükündedir.",
+   "y": "Ehmedê Xanî, Dîwan",
+   "c": "şair sözü"
+  },
+  {
+   "k": "Kêm kêm bixwe, her tim bixwe.",
+   "t": "Az az ye, hep ye.",
+   "c": "atasözü"
+  },
+  {
+   "k": "Şam dûr e, ma mişar jî dûr e!",
+   "t": "Halep oradaysa arşın burada.",
+   "c": "atasözü"
+  },
+  {
+   "k": "Hestiyê zimên tune.",
+   "t": "Dilin kemiği yok.",
+   "c": "deyim"
+  },
+  {
+   "k": "Her sebrekî xêrek pê re ye.",
+   "t": "Her sabrın ardında bir hayır vardır.",
+   "c": "atasözü"
+  },
+  {
+   "k": "Çala ji xelkê re kolayî, xwedî dikevê.",
+   "t": "Başkasına kazılan kuyuya kazan düşer.",
+   "c": "atasözü"
+  },
+  {
+   "k": "Ji hesinê xerab şûrê qenc çênabe.",
+   "t": "Kötü demirden iyi kılıç olmaz.",
+   "c": "atasözü"
+  },
+  {
+   "k": "Firset xenîmet e.",
+   "t": "Fırsat ganimettir.",
+   "c": "atasözü"
+  },
+  {
+   "k": "Bê ‘emel tu ji kes meke hêvî eta û hîmmetê / Bêxered nakêşitin qet kes ji kesê zehmetê",
+   "t": "Çalışmadan kimseden bağış ve yardım umma; karşılıksız kimse kimse için zahmet çekmez.",
+   "y": "Ehmedê Xanî, Dîwan",
+   "c": "şair sözü"
+  },
+  {
+   "k": "Gûzek gûzek dibe dîzek.",
+   "t": "Damlaya damlaya göl olur.",
+   "c": "atasözü"
+  },
+  {
+   "k": "Xelata şivana benîştê kizwana.",
+   "t": "Çam sakızı çoban armağanı.",
+   "c": "atasözü"
+  },
+  {
+   "k": "Şam şêrîn e, weten ji Şamê şêrîntir e.",
+   "t": "Şam tatlıdır, vatan Şam'dan da tatlıdır.",
+   "c": "atasözü"
+  },
+  {
+   "k": "Hem ziyaret e, hem ticaret e.",
+   "t": "Hem ziyaret, hem ticaret.",
+   "c": "deyim"
+  },
+  {
+   "k": "Dinya ne bi zorê ye, bi dorê ye.",
+   "t": "Dünya zorla değil, sırayla döner.",
+   "c": "atasözü"
+  },
+  {
+   "k": "Roja xerab çêdibe, mirovê xerab çênabe.",
+   "t": "Kötü gün düzelir, kötü insan düzelmez.",
+   "c": "atasözü"
+  },
+  {
+   "k": "Mirov ji hespê hevalan zû peya dibe.",
+   "t": "Başkasının atına binen tez iner.",
+   "c": "atasözü"
+  },
+  {
+   "k": "Dil emanet da bi naehlan nedî / Lê bi naehlan me da gewher ‘ebes",
+   "t": "Gönül emanetini ehil olmayana verme; ehil olmayana verdiğimiz inci boşa gitti.",
+   "y": "Melayê Cizîrî, Dîwan",
+   "c": "şair sözü"
+  },
+  {
+   "k": "Diya baş ji hezar me'limî çêtir e.",
+   "t": "İyi bir anne bin öğretmenden iyidir.",
+   "c": "atasözü"
+  },
+  {
+   "k": "Her hevrazek nişûvekî wî heye.",
+   "t": "Her yokuşun bir inişi vardır.",
+   "c": "atasözü"
+  },
+  {
+   "k": "Kurmê darê ji darê ye.",
+   "t": "Ağacın kurdu kendindendir.",
+   "c": "atasözü"
+  },
+  {
+   "k": "Birîndar bi birîna xwe dizane.",
+   "t": "Yaralı, yarasını bilir.",
+   "c": "atasözü"
+  },
+  {
+   "k": "Huner zêrê zer e.",
+   "t": "Sanat altın bileziktir.",
+   "c": "atasözü"
+  },
+  {
+   "k": "Çiya rastî çiya nayê, meriv rastî merivan tê.",
+   "t": "Dağ dağa kavuşmaz, insan insana kavuşur.",
+   "c": "atasözü"
+  },
+  {
+   "k": "Dûvikê derewan ne dirêj e.",
+   "t": "Yalancının mumu yatsıya kadar yanar.",
+   "c": "atasözü"
+  },
+  {
+   "k": "Bi dinarê dinê zinhar da yarê xwe tu nefroşî / Kesê Yusuf firotî wî di ‘alem de xesaret kir",
+   "t": "Dünyanın altınına sakın sevdiğini satma; Yusuf'u satan, dünyada zarar etti.",
+   "y": "Melayê Cizîrî, Dîwan",
+   "c": "şair sözü"
+  },
+  {
+   "k": "Dewê ceribandî çêtir e ji mastê neceribandî.",
+   "t": "Denenmiş ayran, denenmemiş yoğurttan iyidir.",
+   "c": "atasözü"
+  },
+  {
+   "k": "Dil gotinan nabihîze.",
+   "t": "Gönül ferman dinlemez.",
+   "c": "atasözü"
+  },
+  {
+   "k": "Serê ku neêşe girê mede.",
+   "t": "Ağrımayan başı bağlama.",
+   "c": "atasözü"
+  },
+  {
+   "k": "Ê pir zana kêm diaxive.",
+   "t": "Çok bilen az konuşur.",
+   "c": "atasözü"
+  },
+  {
+   "k": "Av ava biçûkan, peyv peyva mezinan.",
+   "t": "Su küçüğün, söz büyüğün.",
+   "c": "atasözü"
+  },
+  {
+   "k": "Durvan qîmeta dur dizane.",
+   "t": "İnciden anlayan incinin değerini bilir.",
+   "c": "atasözü"
+  },
+  {
+   "k": "Hesin bişixule jeng nagire.",
+   "t": "İşleyen demir pas tutmaz.",
+   "c": "atasözü"
+  },
+  {
+   "k": "Minnet ji Xudayê ku bi ‘ebdê xwo Melayê / İksîra xemê ‘işqê, ne dînar û direm da",
+   "t": "Şükürler olsun Allah'a ki kulu Mela'ya aşk derdinin iksirini verdi, altın ve gümüş değil.",
+   "y": "Melayê Cizîrî, Dîwan",
+   "c": "şair sözü"
+  },
+  {
+   "k": "Mirîşka belengazan fer û fer hêk dike.",
+   "t": "Fakirin tavuğu tek tek yumurtlar.",
+   "c": "atasözü"
+  },
+  {
+   "k": "Li piçûkan qusûr, li mezinan efû.",
+   "t": "Küçükten kusur, büyükten af.",
+   "c": "atasözü"
+  },
+  {
+   "k": "Ku du dil bibin tevahî, dê çiya hildin ser çiyayî.",
+   "t": "İki gönül bir olursa dağı dağın üstüne koyar.",
+   "c": "atasözü"
+  },
+  {
+   "k": "Di nav telîsê ka de derzîkî digere.",
+   "t": "Samanlıkta iğne aramak.",
+   "c": "deyim"
+  },
+  {
+   "k": "Hevalên şahiyê zehf in, ên şînê kêm in.",
+   "t": "Düğün dostu çok, yas dostu azdır.",
+   "c": "atasözü"
+  },
+  {
+   "k": "Qitre bi behre giha behri bi ‘eynî xwo ma",
+   "t": "Damla denize ulaştı, deniz yine aynı deniz kaldı.",
+   "y": "Melayê Cizîrî, Dîwan",
+   "c": "şair sözü"
+  }
+ ]
+}
